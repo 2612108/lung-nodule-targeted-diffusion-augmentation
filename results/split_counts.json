@@ -1,0 +1,29 @@
+{
+ "train": {
+  "scans": 629,
+  "ref_nodules": 834,
+  "by_type": {
+   "solid": 694,
+   "partsolid": 75,
+   "nonsolid": 65
+  }
+ },
+ "val": {
+  "scans": 89,
+  "ref_nodules": 121,
+  "by_type": {
+   "solid": 107,
+   "partsolid": 13,
+   "nonsolid": 1
+  }
+ },
+ "test": {
+  "scans": 179,
+  "ref_nodules": 237,
+  "by_type": {
+   "solid": 201,
+   "nonsolid": 22,
+   "partsolid": 14
+  }
+ }
+}

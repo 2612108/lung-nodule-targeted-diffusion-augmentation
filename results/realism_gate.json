@@ -1,0 +1,16 @@
+{
+ "D_vs_real_lt6": {
+  "n_real": 67,
+  "n_syn": 1000,
+  "frechet_pca32": 719.5725381435249,
+  "frechet_real_halves": 918.0790953702523,
+  "auc_real_vs_syn": 0.6718955223880597
+ },
+ "C_vs_real_all": {
+  "n_real": 834,
+  "n_syn": 1000,
+  "frechet_pca32": 432.31537129438306,
+  "frechet_real_halves": 51.624512007210164,
+  "auc_real_vs_syn": 0.7589916067146283
+ }
+}

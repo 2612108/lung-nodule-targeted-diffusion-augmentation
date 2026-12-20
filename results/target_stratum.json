@@ -1,0 +1,105 @@
+{
+ "rule": "highest core-miss rate among cells with >=15 LIDC train nodules; ties merged",
+ "target": [
+  "nonsolid|6-10"
+ ],
+ "table": [
+  {
+   "cell": "nonsolid|10-20",
+   "n_test": 11,
+   "core": 4,
+   "rate": 0.36363636363636365,
+   "n_train": 19,
+   "eligible": true
+  },
+  {
+   "cell": "nonsolid|6-10",
+   "n_test": 8,
+   "core": 4,
+   "rate": 0.5,
+   "n_train": 34,
+   "eligible": true
+  },
+  {
+   "cell": "nonsolid|<6",
+   "n_test": 1,
+   "core": 0,
+   "rate": 0.0,
+   "n_train": 10,
+   "eligible": false
+  },
+  {
+   "cell": "nonsolid|>=20",
+   "n_test": 2,
+   "core": 0,
+   "rate": 0.0,
+   "n_train": 2,
+   "eligible": false
+  },
+  {
+   "cell": "partsolid|10-20",
+   "n_test": 4,
+   "core": 0,
+   "rate": 0.0,
+   "n_train": 19,
+   "eligible": true
+  },
+  {
+   "cell": "partsolid|6-10",
+   "n_test": 4,
+   "core": 0,
+   "rate": 0.0,
+   "n_train": 32,
+   "eligible": true
+  },
+  {
+   "cell": "partsolid|<6",
+   "n_test": 2,
+   "core": 1,
+   "rate": 0.5,
+   "n_train": 7,
+   "eligible": false
+  },
+  {
+   "cell": "partsolid|>=20",
+   "n_test": 4,
+   "core": 0,
+   "rate": 0.0,
+   "n_train": 17,
+   "eligible": true
+  },
+  {
+   "cell": "solid|10-20",
+   "n_test": 51,
+   "core": 4,
+   "rate": 0.0784313725490196,
+   "n_train": 212,
+   "eligible": true
+  },
+  {
+   "cell": "solid|6-10",
+   "n_test": 100,
+   "core": 10,
+   "rate": 0.1,
+   "n_train": 352,
+   "eligible": true
+  },
+  {
+   "cell": "solid|<6",
+   "n_test": 22,
+   "core": 6,
+   "rate": 0.2727272727272727,
+   "n_train": 50,
+   "eligible": true
+  },
+  {
+   "cell": "solid|>=20",
+   "n_test": 28,
+   "core": 2,
+   "rate": 0.07142857142857142,
+   "n_train": 80,
+   "eligible": true
+  }
+ ],
+ "total_core": 31
+}
